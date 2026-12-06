@@ -76,6 +76,9 @@ The requirements required me to have a working project which I can demo at the e
 | Delivery | $45| Delivery |
 
 **NOTE this is not the full BOM please look at [BOM.CSV](BOM.csv) here!**
+## Schmatic
+<img width="1125" height="791" alt="image" src="https://github.com/user-attachments/assets/3f5e3850-a8a0-4052-a05e-78b01c9fd7d3" />
+
 
 
 
